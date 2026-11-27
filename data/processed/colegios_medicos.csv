@@ -1,0 +1,53 @@
+﻿cod_provincia,nombre,web_url,slug_provincia
+01,Colegio Oficial de Médicos de Álava,https://icoma.eus/,álava
+02,Colegio Oficial de Médicos de Albacete,https://www.comalbacete.net/portal/portada/index.aspx,albacete
+03,Colegio Oficial de Médicos de Alicante,https://coma.es/,alicante
+04,Colegio Oficial de Médicos de Almería,https://www.comalmeria.es/,almería
+05,Colegio Oficial de Médicos de Ávila,http://www.icomav.es/,ávila
+06,Colegio Oficial de Médicos de Badajoz,https://www.combadajoz.com/,badajoz
+07,Colegio Oficial de Médicos de Illes Balears,https://www.comib.com/,balears
+08,Colegio Oficial de Médicos de Barcelona,http://www.comb.cat/,barcelona
+09,Colegio Oficial de Médicos de Burgos,https://www.combu.es/,burgos
+10,Colegio Oficial de Médicos de Cáceres,https://comeca.org/,cáceres
+11,Colegio Oficial de Médicos de Cádiz,https://comcadiz.es/,cádiz
+12,Colegio Oficial de Médicos de Castellón,https://comcas.es/portal/portada/,castellón
+13,Colegio Oficial de Médicos de Ciudad Real,https://comciudadreal.es/,ciudad-real
+14,Colegio Oficial de Médicos de Córdoba,https://www.comcordoba.com/,córdoba
+15,Colegio Oficial de Médicos de A Coruña,https://www.comc.es/es/,a-coruña
+16,Colegio Oficial de Médicos de Cuenca,https://comcuenca.org/,cuenca
+17,Colegio Oficial de Médicos de Girona,https://www.comg.cat/ca,girona
+18,Colegio Oficial de Médicos de Granada,https://www.comgranada.com/,granada
+19,Colegio Oficial de Médicos de Guadalajara,http://www.comguada.es/,guadalajara
+20,Colegio Oficial de Médicos de Guipúzcoa,https://www.comgi.eus/,guipúzcoa
+21,Colegio Oficial de Médicos de Huelva,http://www.comhuelva.com/,huelva
+22,Colegio Oficial de Médicos de Huesca,https://colegiomedicoshuesca.es/,huesca
+23,Colegio Oficial de Médicos de Jaén,https://www.colmedjaen.es/,jaén
+24,Colegio Oficial de Médicos de León,https://www.comleon.es/,león
+25,Colegio Oficial de Médicos de Lleida,https://www.comll.cat/,lleida
+26,Colegio Oficial de Médicos de La Rioja,https://medicosrioja.com/,la-rioja
+27,Colegio Oficial de Médicos de Lugo,https://comlugo.org/,lugo
+28,Colegio Oficial de Médicos de Madrid,https://www.icomem.es/,madrid
+29,Colegio Oficial de Médicos de Málaga,https://commalaga.com/,málaga
+30,Colegio Oficial de Médicos de Murcia,https://www.commurcia.es/,murcia
+31,Colegio Oficial de Médicos de Navarra,https://colegiodemedicos.es/,navarra
+32,Colegio Oficial de Médicos de Ourense,https://www.cmourense.org/,ourense
+33,Colegio Oficial de Médicos de Asturias,https://icomast.es/,asturias
+34,Colegio Oficial de Médicos de Palencia,http://www.compalencia.org/compalencia,palencia
+35,Colegio Oficial de Médicos de Las Palmas,https://www.medicoslaspalmas.es/,las-palmas
+36,Colegio Oficial de Médicos de Pontevedra,https://www.cmpont.es/,pontevedra
+37,Colegio Oficial de Médicos de Salamanca,https://comsalamanca.es/,salamanca
+38,Colegio Oficial de Médicos de Santa Cruz de Tenerife,https://medicostenerife.es/,santa-cruz-de-tenerife
+39,Colegio Oficial de Médicos de Cantabria,https://www.comcantabria.es/,cantabria
+40,Colegio Oficial de Médicos de Segovia,https://www.comsegovia.com/,segovia
+41,Colegio Oficial de Médicos de Sevilla,https://www.comsevilla.es/home,sevilla
+42,Colegio Oficial de Médicos de Soria,https://www.comsor.es/,soria
+43,Colegio Oficial de Médicos de Tarragona,https://comt.cat/,tarragona
+44,Colegio Oficial de Médicos de Teruel,http://www.comteruel.es/,teruel
+45,Colegio Oficial de Médicos de Toledo,http://www.comtoledo.org/,toledo
+46,Colegio Oficial de Médicos de Valencia,https://www.comv.es/,valencia
+47,Colegio Oficial de Médicos de Valladolid,https://medicosva.com/,valladolid
+48,Colegio Oficial de Médicos de Vizcaya,https://www.cmb.eus/inicio,vizcaya
+49,Colegio Oficial de Médicos de Zamora,https://www.colmeza.com/,zamora
+50,Colegio Oficial de Médicos de Zaragoza,https://www.comz.org/,zaragoza
+51,Colegio Oficial de Médicos de Ceuta,https://comceuta.es/,ceuta
+52,Colegio Oficial de Médicos de Melilla,https://commelilla.es/,melilla

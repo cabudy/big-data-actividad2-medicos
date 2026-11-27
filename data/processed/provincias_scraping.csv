@@ -1,0 +1,53 @@
+﻿cod_provincia,nombre,nombre_normalizado,capital,num_municipios,superficie_km2,nombre_oficial_wiki,ccaa_wiki,url_municipios
+01,Álava,alava,Vitoria,51,3037.0,Araba/Álava,País Vasco,https://es.wikipedia.org/wiki/Anexo:Municipios_de_Álava
+02,Albacete,albacete,Albacete,87,14924.0,Albacete,Castilla-La Mancha,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Albacete
+03,Alicante,alicante,Alicante,141,5817.0,Alicante/Alacant,Comunidad Valenciana,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Alicante
+04,Almería,almeria,Almería,103,8775.0,Almería,Andalucía,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Almería
+05,Ávila,avila,Ávila,248,8050.0,Ávila,Castilla y León,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Ávila
+06,Badajoz,badajoz,Badajoz,165,21766.0,Badajoz,Extremadura,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Badajoz
+07,Illes Balears,balears,Palma de Mallorca,67,4992.0,Illes Balears,Islas Baleares,https://es.wikipedia.org/wiki/Anexo:Municipios_y_comarcas_de_las_Islas_Baleares
+08,Barcelona,barcelona,Barcelona,311,7728.0,Barcelona,Cataluña,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Barcelona
+09,Burgos,burgos,Burgos,371,14292.0,Burgos,Castilla y León,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Burgos
+10,Cáceres,caceres,Cáceres,223,19868.0,Cáceres,Extremadura,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Cáceres
+11,Cádiz,cadiz,Cádiz,45,7440.0,Cádiz,Andalucía,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Cádiz
+12,Castellón,castellon,Castellón,135,6636.0,Castellón/Castelló,Comunidad Valenciana,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Castellón
+13,Ciudad Real,ciudad real,Ciudad Real,102,19813.0,Ciudad Real,Castilla-La Mancha,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Ciudad_Real
+14,Córdoba,cordoba,Córdoba,77,13771.0,Córdoba,Andalucía,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Córdoba_(España)
+15,A Coruña,coruna,La Coruña,93,7950.0,A Coruña,Galicia,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_La_Coruña
+16,Cuenca,cuenca,Cuenca,238,17140.0,Cuenca,Castilla-La Mancha,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Cuenca
+17,Girona,girona,Gerona,221,5910.0,Girona,Cataluña,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Gerona
+18,Granada,granada,Granada,174,12647.0,Granada,Andalucía,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Granada
+19,Guadalajara,guadalajara,Guadalajara,288,12214.0,Guadalajara,Castilla-La Mancha,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Guadalajara
+20,Guipúzcoa,guipuzcoa,San Sebastián,88,1980.0,Gipuzkoa,País Vasco,https://es.wikipedia.org/wiki/Anexo:Municipios_de_Guipúzcoa
+21,Huelva,huelva,Huelva,80,10128.0,Huelva,Andalucía,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Huelva
+22,Huesca,huesca,Huesca,202,15636.0,Huesca,Aragón,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Huesca
+23,Jaén,jaen,Jaén,97,13496.0,Jaén,Andalucía,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Jaén
+24,León,leon,León,211,15581.0,León,Castilla y León,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_León
+25,Lleida,lleida,Lérida,231,12172.0,Lleida,Cataluña,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Lérida
+26,La Rioja,rioja,Logroño,174,5045.0,La Rioja,La Rioja,https://es.wikipedia.org/wiki/Anexo:Municipios_de_La_Rioja_(España)
+27,Lugo,lugo,Lugo,67,9856.0,Lugo,Galicia,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Lugo
+28,Madrid,madrid,Madrid,179,8028.0,Madrid,Comunidad de Madrid,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_Comunidad_de_Madrid
+29,Málaga,malaga,Málaga,102,7306.0,Málaga,Andalucía,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Málaga
+30,Murcia,murcia,Murcia,45,11314.0,Murcia,Región de Murcia,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_Región_de_Murcia
+31,Navarra,navarra,Pamplona,275,10391.0,Navarra,Navarra,https://es.wikipedia.org/wiki/Anexo:Municipios_de_Navarra
+32,Ourense,ourense,Orense,92,7273.0,Ourense,Galicia,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Orense
+33,Asturias,asturias,Oviedo,78,10604.0,Asturias/Asturies,Principado de Asturias,https://es.wikipedia.org/wiki/Anexo:Concejos_de_Asturias
+34,Palencia,palencia,Palencia,191,8052.0,Palencia,Castilla y León,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Palencia
+35,Las Palmas,palmas,Las Palmas de Gran Canaria,34,4066.0,Las Palmas,Canarias,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Las_Palmas
+36,Pontevedra,pontevedra,Pontevedra,61,4495.0,Pontevedra,Galicia,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Pontevedra
+37,Salamanca,salamanca,Salamanca,362,12350.0,Salamanca,Castilla y León,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Salamanca
+38,Santa Cruz de Tenerife,santa cruz de tenerife,Santa Cruz de Tenerife,54,3381.0,Santa Cruz de Tenerife,Canarias,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Santa_Cruz_de_Tenerife
+39,Cantabria,cantabria,Santander,102,5321.0,Cantabria,Cantabria,https://es.wikipedia.org/wiki/Anexo:Municipios_de_Cantabria
+40,Segovia,segovia,Segovia,209,6921.0,Segovia,Castilla y León,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Segovia
+41,Sevilla,sevilla,Sevilla,106,14036.0,Sevilla,Andalucía,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Sevilla
+42,Soria,soria,Soria,183,10306.0,Soria,Castilla y León,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Soria
+43,Tarragona,tarragona,Tarragona,184,6303.0,Tarragona,Cataluña,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Tarragona
+44,Teruel,teruel,Teruel,236,14810.0,Teruel,Aragón,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Teruel
+45,Toledo,toledo,Toledo,204,15370.0,Toledo,Castilla-La Mancha,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Toledo
+46,Valencia,valencia,Valencia,266,10807.0,València,Comunidad Valenciana,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Valencia
+47,Valladolid,valladolid,Valladolid,225,8110.0,Valladolid,Castilla y León,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Valladolid
+48,Vizcaya,vizcaya,Bilbao,113,2217.0,Bizkaia,País Vasco,https://es.wikipedia.org/wiki/Anexo:Municipios_de_Vizcaya
+49,Zamora,zamora,Zamora,248,10561.0,Zamora,Castilla y León,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Zamora
+50,Zaragoza,zaragoza,Zaragoza,293,17274.0,Zaragoza,Aragón,https://es.wikipedia.org/wiki/Anexo:Municipios_de_la_provincia_de_Zaragoza
+51,Ceuta,ceuta,,,19.0,,,
+52,Melilla,melilla,,,13.0,,,
